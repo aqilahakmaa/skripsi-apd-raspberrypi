@@ -1,0 +1,9 @@
+waktu,skenario,jarak_m,lux,cahaya,jumlah_orang,jumlah_melanggar,pelanggaran,fps,snapshot
+2026-12-06T17:33:38.218,tesfps_pytorch,,,,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.02,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173338_218.jpg
+2026-12-06T17:33:42.236,tesfps_pytorch,,,,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.02,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173342_236.jpg
+2026-12-06T17:33:45.246,tesfps_pytorch,,,,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.02,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173345_247.jpg
+2026-12-06T17:33:50.234,tesfps_pytorch,,,,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.02,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173350_234.jpg
+2026-12-06T17:33:53.252,tesfps_pytorch,,,,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.01,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173353_252.jpg
+2026-12-06T17:33:56.261,tesfps_pytorch,,,,1,1,ID2:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.02,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173356_261.jpg
+2026-12-06T17:33:58.294,tesfps_pytorch,,,,2,2,ID2:tanpa_helm+tanpa_rompi+tanpa_sepatu ; ID3:tanpa_helm+tanpa_sepatu,1.0,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173358_294.jpg
+2026-12-06T17:34:01.313,tesfps_pytorch,,,,2,2,ID3:tanpa_sepatu ; ID2:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.04,hasil_uji/20261206_173330_tesfps_pytorch/snapshot/20261206_173401_314.jpg
