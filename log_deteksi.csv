@@ -1,0 +1,350 @@
+waktu,skenario,jarak_m,lux,cahaya,apd_aktual,kelas_terdeteksi,confidence,bbox_xyxy,status,latensi_inferensi_ms,latensi_total_ms,fps,cpu_persen,ram_persen
+2026-11-22T22:25:07.777,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,513.55,5285.73,0.19,37.3,21.5
+2026-11-22T22:25:08.868,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,496.18,1011.67,0.99,77.1,22.0
+2026-11-22T22:25:09.936,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,484.94,1007.78,0.99,77.8,22.7
+2026-11-22T22:25:11.006,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,481.15,996.18,1.0,77.2,22.9
+2026-11-22T22:25:12.068,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,494.4,1005.07,0.99,78.4,23.4
+2026-11-22T22:25:13.117,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,479.55,994.05,1.01,77.5,23.5
+2026-11-22T22:25:14.181,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,490.34,1006.97,0.99,77.5,22.9
+2026-11-22T22:25:15.232,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,481.82,995.93,1.0,78.2,23.5
+2026-11-22T22:25:16.320,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,506.18,1016.81,0.98,77.2,23.3
+2026-11-22T22:25:17.359,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,474.95,984.51,1.02,78.7,23.0
+2026-11-22T22:25:18.436,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,497.56,1021.46,0.98,76.9,23.7
+2026-11-22T22:25:19.489,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,482.27,996.56,1.0,79.0,23.2
+2026-11-22T22:25:20.539,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,485.63,999.74,1.0,77.5,23.2
+2026-11-22T22:25:21.609,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,487.76,997.63,1.0,77.7,23.5
+2026-11-22T22:25:22.664,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,479.01,997.54,1.0,78.4,23.4
+2026-11-22T22:25:23.747,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,489.01,1009.93,0.99,76.9,23.1
+2026-11-22T22:25:24.812,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,491.8,1008.52,0.99,77.7,22.9
+2026-11-22T22:25:25.889,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,488.49,1003.86,1.0,77.5,22.7
+2026-11-22T22:25:26.961,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,488.81,1016.03,0.98,77.7,22.8
+2026-11-22T22:25:28.036,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,491.99,1018.29,0.98,77.6,22.2
+2026-11-22T22:25:29.105,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,497.62,1012.3,0.99,77.7,22.7
+2026-11-22T22:25:30.152,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,484.33,989.91,1.01,78.3,23.7
+2026-11-22T22:25:31.219,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,494.78,1011.76,0.99,76.7,23.9
+2026-11-22T22:25:32.287,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,487.72,1012.04,0.99,76.9,23.7
+2026-11-22T22:25:33.349,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,480.03,994.65,1.01,78.3,23.7
+2026-11-22T22:25:34.433,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,499.1,1027.67,0.97,76.7,23.6
+2026-11-22T22:25:35.502,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,488.34,1014.02,0.99,77.4,23.6
+2026-11-22T22:25:36.567,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,494.21,1010.64,0.99,77.8,22.9
+2026-11-22T22:25:37.629,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,493.34,1008.52,0.99,78.8,22.8
+2026-11-22T22:25:38.672,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,480.04,988.75,1.01,78.4,22.9
+2026-11-22T22:25:39.722,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,487.2,992.96,1.01,77.7,22.9
+2026-11-22T22:25:40.763,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,477.2,983.3,1.02,78.5,22.6
+2026-11-22T22:25:41.826,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,482.65,1004.84,1.0,77.5,22.5
+2026-11-22T22:25:42.900,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,501.04,1017.15,0.98,77.1,23.4
+2026-11-22T22:25:43.950,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,484.08,992.65,1.01,78.0,23.5
+2026-11-22T22:25:44.992,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,477.78,983.94,1.02,78.8,23.5
+2026-11-22T22:25:46.040,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,480.32,994.4,1.01,78.6,23.3
+2026-11-22T22:25:47.106,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,482.89,991.99,1.01,77.1,23.8
+2026-11-22T22:25:48.162,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,490.36,997.34,1.0,77.9,23.5
+2026-11-22T22:25:49.221,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,498.04,1001.32,1.0,78.1,23.6
+2026-11-22T22:25:50.283,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,485.28,1003.64,1.0,77.0,23.5
+2026-11-22T22:25:51.333,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,483.41,992.84,1.01,77.7,23.9
+2026-11-22T22:25:52.399,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,Tidak ada orang,481.07,992.89,1.01,77.2,24.1
+2026-11-22T22:25:53.446,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.861,"[434.9, 142.2, 619.0, 369.2]",APD Tidak Lengkap,489.3,988.41,1.01,77.9,23.6
+2026-11-22T22:25:53.446,berpindah_terang_lengkap,,,terang,lengkap,helm,0.811,"[494.0, 33.8, 586.4, 118.7]",APD Tidak Lengkap,489.3,988.41,1.01,77.9,23.6
+2026-11-22T22:25:54.520,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.818,"[462.3, 174.7, 615.2, 388.1]",APD Tidak Lengkap,485.92,999.55,1.0,77.5,23.2
+2026-11-22T22:25:55.601,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.852,"[483.6, 190.4, 610.3, 370.2]",APD Tidak Lengkap,489.57,1007.99,0.99,77.7,22.8
+2026-11-22T22:25:55.601,berpindah_terang_lengkap,,,terang,lengkap,helm,0.631,"[498.0, 100.2, 592.8, 170.4]",APD Tidak Lengkap,489.57,1007.99,0.99,77.7,22.8
+2026-11-22T22:25:55.601,berpindah_terang_lengkap,,,terang,lengkap,helm,0.595,"[527.9, 117.8, 591.3, 172.3]",APD Tidak Lengkap,489.57,1007.99,0.99,77.7,22.8
+2026-11-22T22:25:56.679,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.884,"[507.7, 193.8, 606.5, 321.0]",APD Tidak Lengkap,489.88,1007.29,0.99,76.8,22.6
+2026-11-22T22:25:56.679,berpindah_terang_lengkap,,,terang,lengkap,helm,0.596,"[533.6, 135.3, 587.1, 179.6]",APD Tidak Lengkap,489.88,1007.29,0.99,76.8,22.6
+2026-11-22T22:25:57.759,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.824,"[470.3, 196.2, 554.8, 336.8]",APD Tidak Lengkap,497.9,1023.32,0.98,77.1,22.6
+2026-11-22T22:25:58.824,berpindah_terang_lengkap,,,terang,lengkap,helm,0.548,"[482.5, 125.7, 539.8, 174.7]",APD Tidak Lengkap,497.13,1013.02,0.99,77.3,22.7
+2026-11-22T22:25:59.906,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,500.0,1026.14,0.97,76.7,23.4
+2026-11-22T22:26:00.964,berpindah_terang_lengkap,,,terang,lengkap,helm,0.588,"[473.5, 136.3, 530.9, 175.4]",APD Tidak Lengkap,481.94,987.03,1.01,77.5,23.5
+2026-11-22T22:26:02.040,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,484.08,1004.43,1.0,76.9,24.4
+2026-11-22T22:26:03.118,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,482.97,1006.66,0.99,77.0,24.5
+2026-11-22T22:26:04.174,berpindah_terang_lengkap,,,terang,lengkap,-,-,-,APD Tidak Lengkap,481.76,1000.18,1.0,77.9,23.6
+2026-11-22T22:26:05.253,berpindah_terang_lengkap,,,terang,lengkap,rompi,0.85,"[471.5, 201.5, 561.3, 330.4]",APD Tidak Lengkap,492.43,1023.73,0.98,78.0,23.2
+2026-11-22T22:26:06.318,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.869,"[508.5, 208.3, 592.1, 329.6]",APD Tidak Lengkap,483.66,1008.69,0.99,78.2,23.5
+2026-11-22T22:26:06.318,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.667,"[521.9, 169.6, 563.9, 205.1]",APD Tidak Lengkap,483.66,1008.69,0.99,78.2,23.5
+2026-11-22T22:26:07.397,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,486.38,1006.76,0.99,77.5,23.7
+2026-11-22T22:26:08.471,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,498.69,1018.65,0.98,78.1,24.0
+2026-11-22T22:26:09.547,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,492.12,1008.07,0.99,76.6,23.7
+2026-11-22T22:26:10.599,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.574,"[558.1, 166.2, 604.5, 198.3]",APD Tidak Lengkap,481.87,997.76,1.0,77.8,24.2
+2026-11-22T22:26:11.646,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.83,"[531.3, 211.4, 611.7, 332.4]",APD Tidak Lengkap,485.31,995.91,1.0,78.9,23.6
+2026-11-22T22:26:11.646,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.611,"[558.8, 166.2, 603.7, 195.6]",APD Tidak Lengkap,485.31,995.91,1.0,78.9,23.6
+2026-11-22T22:26:12.742,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.848,"[529.1, 209.8, 613.6, 330.4]",APD Tidak Lengkap,488.58,1005.99,0.99,75.3,23.2
+2026-11-22T22:26:12.742,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.566,"[562.1, 164.9, 605.7, 194.1]",APD Tidak Lengkap,488.58,1005.99,0.99,75.3,23.2
+2026-11-22T22:26:13.812,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.847,"[529.8, 211.9, 615.7, 331.2]",APD Tidak Lengkap,475.49,1001.0,1.0,78.4,22.9
+2026-11-22T22:26:13.812,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.609,"[560.9, 164.4, 605.8, 193.4]",APD Tidak Lengkap,475.49,1001.0,1.0,78.4,22.9
+2026-11-22T22:26:14.871,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.835,"[529.8, 211.8, 614.8, 331.5]",APD Tidak Lengkap,486.7,1006.0,0.99,79.4,22.8
+2026-11-22T22:26:14.871,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.606,"[561.1, 165.0, 605.8, 194.3]",APD Tidak Lengkap,486.7,1006.0,0.99,79.4,22.8
+2026-11-22T22:26:15.957,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.846,"[530.4, 211.7, 615.2, 331.4]",APD Tidak Lengkap,500.49,1033.02,0.97,77.0,23.6
+2026-11-22T22:26:15.957,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.605,"[558.8, 165.1, 605.7, 196.1]",APD Tidak Lengkap,500.49,1033.02,0.97,77.0,23.6
+2026-11-22T22:26:17.015,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.85,"[529.6, 212.3, 615.4, 332.2]",APD Tidak Lengkap,488.05,1005.1,0.99,78.0,23.6
+2026-11-22T22:26:17.015,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.614,"[558.1, 166.2, 604.0, 196.6]",APD Tidak Lengkap,488.05,1005.1,0.99,78.0,23.6
+2026-11-22T22:26:18.068,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.86,"[529.1, 211.9, 615.9, 332.0]",APD Tidak Lengkap,489.37,999.21,1.0,78.5,23.7
+2026-11-22T22:26:18.068,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.609,"[558.6, 166.2, 604.3, 196.0]",APD Tidak Lengkap,489.37,999.21,1.0,78.5,23.7
+2026-11-22T22:26:19.145,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.838,"[528.9, 211.8, 616.4, 332.2]",APD Tidak Lengkap,483.72,1009.04,0.99,77.2,23.6
+2026-11-22T22:26:19.145,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.506,"[560.3, 165.3, 605.3, 192.2]",APD Tidak Lengkap,483.72,1009.04,0.99,77.2,23.6
+2026-11-22T22:26:20.203,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.828,"[530.6, 211.7, 614.9, 330.6]",APD Tidak Lengkap,483.88,1004.78,1.0,78.1,23.4
+2026-11-22T22:26:20.203,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.513,"[560.9, 164.0, 605.0, 192.5]",APD Tidak Lengkap,483.88,1004.78,1.0,78.1,23.4
+2026-11-22T22:26:21.268,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.831,"[530.9, 211.8, 616.2, 331.6]",APD Tidak Lengkap,492.82,1012.3,0.99,78.4,23.7
+2026-11-22T22:26:22.326,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.815,"[532.3, 209.8, 613.7, 330.5]",APD Tidak Lengkap,490.03,1001.57,1.0,79.2,23.3
+2026-11-22T22:26:22.326,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.552,"[558.8, 163.9, 603.7, 196.4]",APD Tidak Lengkap,490.03,1001.57,1.0,79.2,23.3
+2026-11-22T22:26:23.386,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,481.45,988.46,1.01,77.7,24.2
+2026-11-22T22:26:24.423,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.505,"[588.1, 172.0, 638.4, 208.9]",APD Tidak Lengkap,470.71,973.41,1.03,78.0,24.0
+2026-11-22T22:26:25.491,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.649,"[585.5, 168.5, 627.2, 198.3]",APD Tidak Lengkap,480.94,997.75,1.0,77.6,23.5
+2026-11-22T22:26:26.547,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.678,"[585.3, 168.8, 628.3, 201.0]",APD Tidak Lengkap,480.28,986.68,1.01,77.6,23.8
+2026-11-22T22:26:27.621,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.676,"[585.3, 168.7, 628.4, 202.3]",APD Tidak Lengkap,488.77,1005.75,0.99,77.4,24.0
+2026-11-22T22:26:28.685,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.671,"[584.1, 169.9, 627.3, 201.1]",APD Tidak Lengkap,485.17,995.25,1.0,78.3,23.6
+2026-11-22T22:26:29.749,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.866,"[528.8, 213.3, 615.2, 331.4]",APD Tidak Lengkap,490.95,1009.89,0.99,78.5,23.8
+2026-11-22T22:26:29.749,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.613,"[558.7, 165.6, 604.9, 196.3]",APD Tidak Lengkap,490.95,1009.89,0.99,78.5,23.8
+2026-11-22T22:26:30.835,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.855,"[531.2, 212.4, 614.9, 331.6]",APD Tidak Lengkap,502.51,1031.96,0.97,76.8,23.3
+2026-11-22T22:26:30.835,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.57,"[560.0, 164.8, 605.6, 192.7]",APD Tidak Lengkap,502.51,1031.96,0.97,76.8,23.3
+2026-11-22T22:26:31.912,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.852,"[529.1, 212.4, 615.1, 332.3]",APD Tidak Lengkap,487.06,1009.8,0.99,77.2,23.1
+2026-11-22T22:26:31.912,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.599,"[559.2, 164.4, 605.6, 193.8]",APD Tidak Lengkap,487.06,1009.8,0.99,77.2,23.1
+2026-11-22T22:26:32.963,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.831,"[530.9, 210.9, 613.5, 331.0]",APD Tidak Lengkap,487.49,996.96,1.0,78.6,22.7
+2026-11-22T22:26:32.963,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.507,"[559.1, 163.7, 605.4, 194.3]",APD Tidak Lengkap,487.49,996.96,1.0,78.6,22.7
+2026-11-22T22:26:34.018,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.831,"[531.0, 209.2, 614.4, 329.6]",APD Tidak Lengkap,489.47,1002.57,1.0,79.0,22.7
+2026-11-22T22:26:34.018,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.569,"[563.1, 163.6, 606.0, 191.6]",APD Tidak Lengkap,489.47,1002.57,1.0,79.0,22.7
+2026-11-22T22:26:35.073,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.842,"[534.4, 209.0, 618.5, 331.9]",APD Tidak Lengkap,486.3,1001.13,1.0,77.9,22.6
+2026-11-22T22:26:35.073,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.633,"[574.3, 165.3, 610.9, 194.2]",APD Tidak Lengkap,486.3,1001.13,1.0,77.9,22.6
+2026-11-22T22:26:36.136,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,486.6,1008.47,0.99,77.8,22.9
+2026-11-22T22:26:37.199,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.811,"[515.4, 203.1, 595.0, 326.9]",APD Tidak Lengkap,481.01,996.63,1.0,78.2,23.0
+2026-11-22T22:26:37.199,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.589,"[536.0, 158.6, 578.2, 188.1]",APD Tidak Lengkap,481.01,996.63,1.0,78.2,23.0
+2026-11-22T22:26:38.267,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.674,"[552.4, 158.6, 597.3, 193.5]",APD Tidak Lengkap,486.92,1012.5,0.99,77.8,23.7
+2026-11-22T22:26:39.337,berpindah_terang_lengkap,9,127,terang,lengkap,rompi,0.869,"[494.9, 202.7, 583.5, 339.1]",APD Tidak Lengkap,484.11,998.71,1.0,77.2,23.7
+2026-11-22T22:26:39.337,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.691,"[527.7, 147.8, 574.5, 191.0]",APD Tidak Lengkap,484.11,998.71,1.0,77.2,23.7
+2026-11-22T22:26:40.413,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,492.63,1005.49,0.99,77.3,23.8
+2026-11-22T22:26:41.472,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,480.94,987.28,1.01,77.8,24.2
+2026-11-22T22:26:42.540,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,481.18,996.41,1.0,77.6,24.2
+2026-11-22T22:26:43.601,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,489.87,1005.69,0.99,78.0,23.9
+2026-11-22T22:26:44.650,berpindah_terang_lengkap,9,127,terang,lengkap,-,-,-,APD Tidak Lengkap,487.96,993.31,1.01,77.4,23.9
+2026-11-22T22:26:45.719,berpindah_terang_lengkap,9,127,terang,lengkap,helm,0.746,"[541.5, 123.1, 597.1, 173.0]",APD Tidak Lengkap,493.88,1012.98,0.99,78.6,23.3
+2026-11-22T22:26:46.778,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.822,"[504.4, 193.3, 617.2, 349.7]",APD Tidak Lengkap,493.08,1005.43,0.99,78.4,22.7
+2026-11-22T22:26:46.778,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.733,"[536.9, 118.1, 596.9, 170.2]",APD Tidak Lengkap,493.08,1005.43,0.99,78.4,22.7
+2026-11-22T22:26:47.883,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.825,"[505.1, 191.6, 621.9, 352.4]",APD Tidak Lengkap,498.28,1033.84,0.97,77.6,23.2
+2026-11-22T22:26:47.883,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.759,"[541.0, 117.5, 601.0, 171.7]",APD Tidak Lengkap,498.28,1033.84,0.97,77.6,23.2
+2026-11-22T22:26:48.981,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.812,"[511.4, 189.9, 622.3, 350.3]",APD Tidak Lengkap,504.22,1028.06,0.97,77.0,23.6
+2026-11-22T22:26:48.981,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.766,"[542.3, 121.3, 602.4, 170.0]",APD Tidak Lengkap,504.22,1028.06,0.97,77.0,23.6
+2026-11-22T22:26:50.037,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.825,"[507.6, 192.1, 621.6, 353.5]",APD Tidak Lengkap,485.16,1004.74,1.0,78.7,23.7
+2026-11-22T22:26:50.037,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.763,"[540.4, 119.1, 598.8, 172.5]",APD Tidak Lengkap,485.16,1004.74,1.0,78.7,23.7
+2026-11-22T22:26:51.102,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.838,"[506.9, 190.0, 623.9, 356.9]",APD Tidak Lengkap,486.77,1009.65,0.99,78.4,23.4
+2026-11-22T22:26:51.102,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.745,"[541.8, 119.6, 599.0, 170.1]",APD Tidak Lengkap,486.77,1009.65,0.99,78.4,23.4
+2026-11-22T22:26:52.167,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.752,"[540.6, 120.2, 598.4, 169.2]",APD Tidak Lengkap,491.55,1011.55,0.99,78.0,24.0
+2026-11-22T22:26:53.243,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.752,"[540.4, 118.6, 598.5, 170.6]",APD Tidak Lengkap,498.31,1021.32,0.98,78.2,23.6
+2026-11-22T22:26:54.338,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.814,"[511.0, 189.4, 624.0, 350.6]",APD Tidak Lengkap,498.85,1024.8,0.98,76.9,23.4
+2026-11-22T22:26:54.338,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.739,"[540.6, 117.8, 597.9, 168.4]",APD Tidak Lengkap,498.85,1024.8,0.98,76.9,23.4
+2026-11-22T22:26:55.406,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.804,"[514.1, 191.4, 622.6, 350.9]",APD Tidak Lengkap,495.97,1012.02,0.99,78.0,23.2
+2026-11-22T22:26:55.406,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.75,"[540.4, 115.5, 598.5, 169.9]",APD Tidak Lengkap,495.97,1012.02,0.99,78.0,23.2
+2026-11-22T22:26:56.496,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.738,"[540.6, 119.6, 598.4, 168.8]",APD Tidak Lengkap,491.99,1019.73,0.98,77.0,23.5
+2026-11-22T22:26:57.557,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.806,"[514.1, 189.8, 623.9, 344.4]",APD Tidak Lengkap,481.17,1005.98,0.99,79.0,23.5
+2026-11-22T22:26:57.557,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.749,"[541.4, 117.2, 601.0, 169.4]",APD Tidak Lengkap,481.17,1005.98,0.99,79.0,23.5
+2026-11-22T22:26:58.634,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.813,"[519.3, 190.4, 624.1, 356.3]",APD Tidak Lengkap,492.32,1023.04,0.98,77.4,24.3
+2026-11-22T22:26:58.634,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.765,"[541.8, 121.7, 601.1, 169.5]",APD Tidak Lengkap,492.32,1023.04,0.98,77.4,24.3
+2026-11-22T22:26:59.699,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.767,"[542.2, 119.5, 602.9, 170.3]",APD Tidak Lengkap,486.5,1009.62,0.99,78.5,24.2
+2026-11-22T22:27:00.783,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.75,"[542.1, 119.3, 598.5, 169.6]",APD Tidak Lengkap,495.17,1014.53,0.99,76.8,23.9
+2026-11-22T22:27:01.875,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.804,"[517.4, 190.6, 621.3, 347.1]",APD Tidak Lengkap,490.48,1022.13,0.98,77.0,23.4
+2026-11-22T22:27:01.875,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.727,"[537.0, 114.8, 596.3, 170.9]",APD Tidak Lengkap,490.48,1022.13,0.98,77.0,23.4
+2026-11-22T22:27:02.953,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.733,"[540.7, 116.4, 598.1, 169.3]",APD Tidak Lengkap,496.2,1026.32,0.97,77.8,23.2
+2026-11-22T22:27:04.019,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.8,"[517.2, 190.2, 623.5, 344.2]",APD Tidak Lengkap,492.75,1010.67,0.99,78.2,23.6
+2026-11-22T22:27:04.019,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.757,"[542.2, 119.9, 599.6, 168.1]",APD Tidak Lengkap,492.75,1010.67,0.99,78.2,23.6
+2026-11-22T22:27:05.094,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.801,"[520.6, 190.1, 626.1, 340.4]",APD Tidak Lengkap,481.81,1004.47,1.0,77.8,23.7
+2026-11-22T22:27:05.094,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.755,"[541.1, 118.5, 600.8, 171.8]",APD Tidak Lengkap,481.81,1004.47,1.0,77.8,23.7
+2026-11-22T22:27:06.172,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.741,"[542.7, 118.4, 602.8, 170.3]",APD Tidak Lengkap,490.93,1023.26,0.98,78.1,23.7
+2026-11-22T22:27:07.257,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.746,"[544.7, 121.9, 603.9, 170.7]",APD Tidak Lengkap,499.64,1014.77,0.99,77.2,23.7
+2026-11-22T22:27:08.356,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.751,"[543.8, 120.7, 602.9, 169.9]",APD Tidak Lengkap,494.51,1029.24,0.97,76.7,23.8
+2026-11-22T22:27:09.427,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.747,"[554.4, 125.1, 606.7, 167.0]",APD Tidak Lengkap,496.86,1016.1,0.98,77.9,24.4
+2026-11-22T22:27:10.503,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.733,"[545.2, 120.8, 605.0, 169.5]",APD Tidak Lengkap,502.9,1022.13,0.98,78.1,24.3
+2026-11-22T22:27:11.582,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.757,"[546.8, 123.0, 604.8, 168.9]",APD Tidak Lengkap,502.13,1022.64,0.98,78.3,24.4
+2026-11-22T22:27:12.655,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.736,"[549.1, 124.8, 605.9, 166.9]",APD Tidak Lengkap,497.41,1019.05,0.98,77.7,23.7
+2026-11-22T22:27:13.741,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.723,"[557.4, 126.4, 617.3, 172.8]",APD Tidak Lengkap,497.54,1014.97,0.99,77.0,23.1
+2026-11-22T22:27:14.814,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.804,"[514.1, 192.6, 623.8, 357.2]",APD Tidak Lengkap,489.95,1019.62,0.98,78.3,23.0
+2026-11-22T22:27:14.814,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.735,"[554.6, 125.1, 607.6, 166.9]",APD Tidak Lengkap,489.95,1019.62,0.98,78.3,23.0
+2026-11-22T22:27:15.893,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.832,"[506.8, 191.9, 619.3, 356.1]",APD Tidak Lengkap,499.74,1027.42,0.97,78.0,23.2
+2026-11-22T22:27:15.893,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.752,"[542.5, 118.4, 601.7, 172.3]",APD Tidak Lengkap,499.74,1027.42,0.97,78.0,23.2
+2026-11-22T22:27:16.990,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.816,"[509.1, 193.1, 618.5, 347.1]",APD Tidak Lengkap,497.84,1026.16,0.97,77.0,23.1
+2026-11-22T22:27:16.990,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.716,"[539.2, 116.0, 596.0, 169.9]",APD Tidak Lengkap,497.84,1026.16,0.97,77.0,23.1
+2026-11-22T22:27:18.064,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.802,"[515.0, 190.1, 621.2, 343.2]",APD Tidak Lengkap,493.52,1019.36,0.98,77.9,23.0
+2026-11-22T22:27:18.064,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.744,"[542.2, 115.8, 599.7, 170.0]",APD Tidak Lengkap,493.52,1019.36,0.98,77.9,23.0
+2026-11-22T22:27:19.132,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.803,"[516.0, 190.7, 620.9, 350.2]",APD Tidak Lengkap,497.99,1013.54,0.99,77.7,23.6
+2026-11-22T22:27:19.132,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.761,"[543.0, 121.0, 603.7, 170.2]",APD Tidak Lengkap,497.99,1013.54,0.99,77.7,23.6
+2026-11-22T22:27:20.190,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.804,"[510.0, 190.8, 620.3, 357.6]",APD Tidak Lengkap,491.17,1004.89,1.0,78.2,24.4
+2026-11-22T22:27:20.190,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.751,"[541.4, 115.9, 602.6, 171.8]",APD Tidak Lengkap,491.17,1004.89,1.0,78.2,24.4
+2026-11-22T22:27:21.252,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.756,"[541.9, 119.4, 602.4, 171.1]",APD Tidak Lengkap,489.38,1006.89,0.99,78.6,23.8
+2026-11-22T22:27:22.339,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.819,"[507.8, 192.0, 620.3, 359.6]",APD Tidak Lengkap,496.43,1017.92,0.98,77.3,23.9
+2026-11-22T22:27:22.339,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.737,"[542.7, 120.5, 601.2, 170.5]",APD Tidak Lengkap,496.43,1017.92,0.98,77.3,23.9
+2026-11-22T22:27:23.404,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.829,"[507.0, 191.0, 622.1, 357.5]",APD Tidak Lengkap,486.79,1011.0,0.99,77.6,24.6
+2026-11-22T22:27:23.404,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.746,"[542.2, 120.4, 601.6, 171.3]",APD Tidak Lengkap,486.79,1011.0,0.99,77.6,24.6
+2026-11-22T22:27:24.462,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.867,"[501.5, 194.5, 629.8, 355.9]",APD Tidak Lengkap,485.73,1003.8,1.0,78.5,23.7
+2026-11-22T22:27:24.462,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.713,"[546.7, 133.5, 605.8, 182.3]",APD Tidak Lengkap,485.73,1003.8,1.0,78.5,23.7
+2026-11-22T22:27:25.522,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.858,"[499.0, 192.3, 609.9, 354.3]",APD Tidak Lengkap,489.01,1005.94,0.99,78.3,23.4
+2026-11-22T22:27:25.522,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.755,"[546.2, 133.6, 609.1, 187.1]",APD Tidak Lengkap,489.01,1005.94,0.99,78.3,23.4
+2026-11-22T22:27:26.599,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.802,"[500.1, 196.2, 621.0, 362.0]",APD Tidak Lengkap,492.68,1022.71,0.98,77.4,23.2
+2026-11-22T22:27:26.599,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.674,"[551.4, 149.1, 608.5, 195.8]",APD Tidak Lengkap,492.68,1022.71,0.98,77.4,23.2
+2026-11-22T22:27:27.694,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.861,"[493.6, 200.3, 614.8, 355.9]",APD Tidak Lengkap,497.3,1023.05,0.98,76.2,23.2
+2026-11-22T22:27:27.694,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.674,"[535.6, 149.8, 600.9, 198.2]",APD Tidak Lengkap,497.3,1023.05,0.98,76.2,23.2
+2026-11-22T22:27:28.760,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.827,"[502.5, 189.9, 616.1, 345.5]",APD Tidak Lengkap,489.31,1013.85,0.99,78.1,24.1
+2026-11-22T22:27:28.760,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.726,"[537.0, 110.6, 595.5, 170.2]",APD Tidak Lengkap,489.31,1013.85,0.99,78.1,24.1
+2026-11-22T22:27:29.837,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.808,"[513.8, 190.7, 620.8, 344.2]",APD Tidak Lengkap,489.27,1006.94,0.99,77.6,24.1
+2026-11-22T22:27:29.837,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.737,"[538.3, 114.9, 596.3, 169.7]",APD Tidak Lengkap,489.27,1006.94,0.99,77.6,24.1
+2026-11-22T22:27:30.934,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.825,"[512.9, 188.0, 624.2, 344.3]",APD Tidak Lengkap,493.83,1026.02,0.97,76.5,23.5
+2026-11-22T22:27:30.934,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.735,"[541.3, 117.9, 598.3, 169.1]",APD Tidak Lengkap,493.83,1026.02,0.97,76.5,23.5
+2026-11-22T22:27:32.023,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.735,"[542.5, 115.7, 600.3, 168.4]",APD Tidak Lengkap,495.35,1018.67,0.98,77.1,23.3
+2026-11-22T22:27:33.107,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.813,"[515.5, 187.0, 626.2, 339.6]",APD Tidak Lengkap,495.79,1029.65,0.97,77.6,22.8
+2026-11-22T22:27:33.107,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.724,"[541.9, 117.6, 599.2, 168.5]",APD Tidak Lengkap,495.79,1029.65,0.97,77.6,22.8
+2026-11-22T22:27:34.177,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.838,"[507.8, 187.1, 627.1, 339.7]",APD Tidak Lengkap,481.7,999.86,1.0,77.7,23.2
+2026-11-22T22:27:34.177,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.721,"[542.5, 111.7, 599.3, 166.6]",APD Tidak Lengkap,481.7,999.86,1.0,77.7,23.2
+2026-11-22T22:27:35.244,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.875,"[508.5, 190.9, 624.4, 339.3]",APD Tidak Lengkap,492.12,1012.18,0.99,79.0,23.2
+2026-11-22T22:27:35.244,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.676,"[540.1, 123.5, 597.7, 162.6]",APD Tidak Lengkap,492.12,1012.18,0.99,79.0,23.2
+2026-11-22T22:27:36.312,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.72,"[547.2, 121.9, 603.6, 166.6]",APD Tidak Lengkap,492.81,1014.15,0.99,78.0,23.8
+2026-11-22T22:27:37.377,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.73,"[547.3, 122.6, 605.1, 166.7]",APD Tidak Lengkap,495.69,1011.14,0.99,78.1,23.9
+2026-11-22T22:27:38.493,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.824,"[528.7, 192.7, 629.9, 341.8]",APD Tidak Lengkap,509.79,1044.95,0.96,76.3,23.8
+2026-11-22T22:27:38.493,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.748,"[560.9, 124.8, 616.9, 173.5]",APD Tidak Lengkap,509.79,1044.95,0.96,76.3,23.8
+2026-11-22T22:27:39.563,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.843,"[486.4, 188.0, 613.4, 341.1]",APD Tidak Lengkap,491.0,1015.05,0.99,77.6,23.5
+2026-11-22T22:27:39.563,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.778,"[491.6, 96.2, 593.2, 165.9]",APD Tidak Lengkap,491.0,1015.05,0.99,77.6,23.5
+2026-11-22T22:27:40.653,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.884,"[473.1, 185.5, 627.4, 368.2]",APD Tidak Lengkap,496.34,1018.05,0.98,76.9,23.0
+2026-11-22T22:27:40.653,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.818,"[536.5, 110.2, 605.9, 180.6]",APD Tidak Lengkap,496.34,1018.05,0.98,76.9,23.0
+2026-11-22T22:27:40.653,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.573,"[505.6, 541.1, 557.7, 585.0]",APD Tidak Lengkap,496.34,1018.05,0.98,76.9,23.0
+2026-11-22T22:27:41.722,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.875,"[473.9, 169.2, 636.5, 359.1]",APD Tidak Lengkap,501.69,1015.95,0.98,78.3,23.5
+2026-11-22T22:27:41.722,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.777,"[547.8, 91.1, 633.1, 167.7]",APD Tidak Lengkap,501.69,1015.95,0.98,78.3,23.5
+2026-11-22T22:27:42.796,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.893,"[462.8, 165.8, 615.3, 359.7]",APD Lengkap,489.55,1017.35,0.98,78.3,23.3
+2026-11-22T22:27:42.796,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.771,"[508.9, 62.5, 594.9, 127.0]",APD Lengkap,489.55,1017.35,0.98,78.3,23.3
+2026-11-22T22:27:42.796,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.605,"[423.0, 591.1, 487.1, 639.5]",APD Lengkap,489.55,1017.35,0.98,78.3,23.3
+2026-11-22T22:27:43.873,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.885,"[471.7, 167.2, 624.0, 363.5]",APD Lengkap,489.97,1021.62,0.98,78.1,23.7
+2026-11-22T22:27:43.873,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.741,"[522.6, 63.6, 602.7, 124.6]",APD Lengkap,489.97,1021.62,0.98,78.1,23.7
+2026-11-22T22:27:43.873,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.521,"[425.0, 586.4, 488.9, 640.0]",APD Lengkap,489.97,1021.62,0.98,78.1,23.7
+2026-11-22T22:27:43.873,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.516,"[511.4, 591.2, 573.1, 647.9]",APD Lengkap,489.97,1021.62,0.98,78.1,23.7
+2026-11-22T22:27:44.952,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.875,"[465.2, 166.0, 630.8, 367.6]",APD Lengkap,495.09,1023.95,0.98,77.8,24.1
+2026-11-22T22:27:44.952,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.761,"[526.7, 64.8, 602.1, 122.9]",APD Lengkap,495.09,1023.95,0.98,77.8,24.1
+2026-11-22T22:27:44.952,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.629,"[515.4, 595.7, 569.0, 647.3]",APD Lengkap,495.09,1023.95,0.98,77.8,24.1
+2026-11-22T22:27:44.952,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.605,"[427.6, 579.8, 489.7, 638.3]",APD Lengkap,495.09,1023.95,0.98,77.8,24.1
+2026-11-22T22:27:46.048,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.868,"[469.6, 166.8, 630.5, 368.5]",APD Lengkap,504.95,1040.23,0.96,77.0,23.7
+2026-11-22T22:27:46.048,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.761,"[528.1, 64.7, 604.3, 121.5]",APD Lengkap,504.95,1040.23,0.96,77.0,23.7
+2026-11-22T22:27:46.048,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.611,"[511.9, 595.3, 569.7, 648.1]",APD Lengkap,504.95,1040.23,0.96,77.0,23.7
+2026-11-22T22:27:46.048,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.513,"[425.1, 598.7, 483.9, 639.0]",APD Lengkap,504.95,1040.23,0.96,77.0,23.7
+2026-11-22T22:27:47.121,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.861,"[470.4, 166.7, 628.7, 369.1]",APD Lengkap,489.45,1017.58,0.98,77.6,24.1
+2026-11-22T22:27:47.121,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.772,"[527.7, 64.4, 602.5, 122.4]",APD Lengkap,489.45,1017.58,0.98,77.6,24.1
+2026-11-22T22:27:47.121,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.595,"[514.6, 591.0, 569.9, 647.4]",APD Lengkap,489.45,1017.58,0.98,77.6,24.1
+2026-11-22T22:27:47.121,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.523,"[426.5, 579.8, 489.0, 638.2]",APD Lengkap,489.45,1017.58,0.98,77.6,24.1
+2026-11-22T22:27:48.205,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.891,"[474.6, 166.9, 630.6, 366.8]",APD Lengkap,496.34,1028.29,0.97,77.2,24.6
+2026-11-22T22:27:48.205,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.8,"[528.5, 62.7, 604.3, 125.1]",APD Lengkap,496.34,1028.29,0.97,77.2,24.6
+2026-11-22T22:27:48.205,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.601,"[514.4, 595.0, 570.1, 647.3]",APD Lengkap,496.34,1028.29,0.97,77.2,24.6
+2026-11-22T22:27:48.205,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.548,"[426.6, 584.9, 489.3, 638.1]",APD Lengkap,496.34,1028.29,0.97,77.2,24.6
+2026-11-22T22:27:49.272,berpindah_terang_lengkap,6,118,terang,lengkap,rompi,0.882,"[474.7, 166.6, 630.3, 362.5]",APD Lengkap,488.73,1011.91,0.99,78.3,24.2
+2026-11-22T22:27:49.272,berpindah_terang_lengkap,6,118,terang,lengkap,helm,0.776,"[529.2, 62.3, 603.8, 125.4]",APD Lengkap,488.73,1011.91,0.99,78.3,24.2
+2026-11-22T22:27:49.272,berpindah_terang_lengkap,6,118,terang,lengkap,sepatu,0.58,"[515.6, 593.2, 570.2, 647.5]",APD Lengkap,488.73,1011.91,0.99,78.3,24.2
+2026-11-22T22:27:50.376,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.885,"[475.1, 164.7, 629.9, 366.3]",APD Lengkap,506.45,1049.33,0.95,77.6,23.7
+2026-11-22T22:27:50.376,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.762,"[528.2, 63.4, 604.6, 125.4]",APD Lengkap,506.45,1049.33,0.95,77.6,23.7
+2026-11-22T22:27:50.376,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.569,"[422.8, 580.1, 490.0, 640.4]",APD Lengkap,506.45,1049.33,0.95,77.6,23.7
+2026-11-22T22:27:50.376,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.542,"[513.2, 596.3, 571.6, 647.4]",APD Lengkap,506.45,1049.33,0.95,77.6,23.7
+2026-11-22T22:27:51.456,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.888,"[472.9, 166.4, 630.4, 368.8]",APD Lengkap,498.05,1024.42,0.98,78.8,23.8
+2026-11-22T22:27:51.456,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.766,"[527.5, 63.4, 604.2, 125.9]",APD Lengkap,498.05,1024.42,0.98,78.8,23.8
+2026-11-22T22:27:51.456,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.623,"[514.4, 587.7, 570.1, 647.8]",APD Lengkap,498.05,1024.42,0.98,78.8,23.8
+2026-11-22T22:27:52.537,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.882,"[471.1, 166.4, 630.8, 364.4]",APD Lengkap,499.0,1026.09,0.97,77.7,23.4
+2026-11-22T22:27:52.537,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.795,"[531.3, 62.8, 603.9, 124.3]",APD Lengkap,499.0,1026.09,0.97,77.7,23.4
+2026-11-22T22:27:52.537,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.637,"[514.9, 582.7, 569.5, 647.9]",APD Lengkap,499.0,1026.09,0.97,77.7,23.4
+2026-11-22T22:27:52.537,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.539,"[425.4, 582.3, 488.1, 639.9]",APD Lengkap,499.0,1026.09,0.97,77.7,23.4
+2026-11-22T22:27:53.602,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.89,"[473.3, 167.8, 629.5, 365.4]",APD Lengkap,483.58,1009.23,0.99,78.5,23.2
+2026-11-22T22:27:53.602,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.782,"[530.0, 63.3, 605.2, 125.3]",APD Lengkap,483.58,1009.23,0.99,78.5,23.2
+2026-11-22T22:27:53.602,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.626,"[513.8, 596.3, 569.4, 647.1]",APD Lengkap,483.58,1009.23,0.99,78.5,23.2
+2026-11-22T22:27:53.602,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.51,"[426.1, 591.5, 488.3, 638.3]",APD Lengkap,483.58,1009.23,0.99,78.5,23.2
+2026-11-22T22:27:54.670,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.867,"[470.9, 168.6, 630.0, 365.0]",APD Lengkap,489.94,1015.6,0.98,77.7,23.1
+2026-11-22T22:27:54.670,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.805,"[531.9, 63.7, 611.2, 125.0]",APD Lengkap,489.94,1015.6,0.98,77.7,23.1
+2026-11-22T22:27:54.670,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.623,"[513.0, 596.3, 569.1, 647.2]",APD Lengkap,489.94,1015.6,0.98,77.7,23.1
+2026-11-22T22:27:54.670,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.544,"[425.1, 600.5, 484.4, 639.1]",APD Lengkap,489.94,1015.6,0.98,77.7,23.1
+2026-11-22T22:27:55.744,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.886,"[474.7, 167.2, 630.5, 370.1]",APD Lengkap,489.03,1018.3,0.98,78.3,23.1
+2026-11-22T22:27:55.744,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.767,"[534.3, 64.1, 609.3, 121.1]",APD Lengkap,489.03,1018.3,0.98,78.3,23.1
+2026-11-22T22:27:55.744,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.621,"[514.3, 595.4, 570.0, 647.4]",APD Lengkap,489.03,1018.3,0.98,78.3,23.1
+2026-11-22T22:27:56.830,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.872,"[473.6, 168.1, 630.3, 363.3]",APD Lengkap,500.74,1029.64,0.97,77.9,23.7
+2026-11-22T22:27:56.830,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.787,"[536.5, 63.6, 610.4, 123.1]",APD Lengkap,500.74,1029.64,0.97,77.9,23.7
+2026-11-22T22:27:57.917,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.857,"[475.8, 168.5, 630.0, 365.9]",APD Lengkap,499.27,1032.06,0.97,77.9,23.6
+2026-11-22T22:27:57.917,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.807,"[535.1, 63.1, 610.4, 125.4]",APD Lengkap,499.27,1032.06,0.97,77.9,23.6
+2026-11-22T22:27:57.917,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.603,"[515.9, 596.3, 569.7, 647.7]",APD Lengkap,499.27,1032.06,0.97,77.9,23.6
+2026-11-22T22:27:57.917,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.575,"[416.1, 595.9, 486.4, 642.0]",APD Lengkap,499.27,1032.06,0.97,77.9,23.6
+2026-11-22T22:27:59.018,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.889,"[473.7, 167.7, 630.7, 372.6]",APD Lengkap,510.63,1045.83,0.96,78.1,23.6
+2026-11-22T22:27:59.018,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.795,"[535.7, 64.2, 610.5, 123.4]",APD Lengkap,510.63,1045.83,0.96,78.1,23.6
+2026-11-22T22:27:59.018,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.624,"[512.7, 596.1, 570.3, 647.7]",APD Lengkap,510.63,1045.83,0.96,78.1,23.6
+2026-11-22T22:27:59.018,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.504,"[425.2, 581.5, 489.8, 638.6]",APD Lengkap,510.63,1045.83,0.96,78.1,23.6
+2026-11-22T22:28:00.089,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.887,"[475.3, 168.2, 630.8, 367.2]",APD Lengkap,494.42,1016.22,0.98,78.3,23.6
+2026-11-22T22:28:00.089,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.788,"[536.4, 63.5, 611.1, 122.6]",APD Lengkap,494.42,1016.22,0.98,78.3,23.6
+2026-11-22T22:28:01.161,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.855,"[473.4, 166.9, 631.9, 362.4]",APD Lengkap,492.97,1016.71,0.98,77.9,23.5
+2026-11-22T22:28:01.161,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.77,"[536.4, 63.7, 609.0, 122.3]",APD Lengkap,492.97,1016.71,0.98,77.9,23.5
+2026-11-22T22:28:01.161,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.574,"[516.9, 593.2, 571.0, 647.8]",APD Lengkap,492.97,1016.71,0.98,77.9,23.5
+2026-11-22T22:28:02.239,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.887,"[476.1, 167.8, 631.5, 364.5]",APD Lengkap,493.02,1023.34,0.98,78.2,23.8
+2026-11-22T22:28:02.239,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.8,"[536.0, 64.0, 612.3, 124.0]",APD Lengkap,493.02,1023.34,0.98,78.2,23.8
+2026-11-22T22:28:02.239,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.516,"[513.8, 599.6, 570.7, 647.4]",APD Lengkap,493.02,1023.34,0.98,78.2,23.8
+2026-11-22T22:28:03.314,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.86,"[476.2, 167.7, 630.1, 360.0]",APD Lengkap,497.51,1020.35,0.98,78.3,23.6
+2026-11-22T22:28:03.314,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.794,"[538.5, 64.9, 612.9, 124.2]",APD Lengkap,497.51,1020.35,0.98,78.3,23.6
+2026-11-22T22:28:03.314,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.634,"[485.2, 94.4, 542.8, 196.6]",APD Lengkap,497.51,1020.35,0.98,78.3,23.6
+2026-11-22T22:28:03.314,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.522,"[426.5, 594.6, 489.1, 637.4]",APD Lengkap,497.51,1020.35,0.98,78.3,23.6
+2026-11-22T22:28:04.385,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.874,"[473.3, 166.9, 632.4, 365.0]",APD Lengkap,491.44,1014.77,0.99,78.7,23.3
+2026-11-22T22:28:04.385,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.793,"[530.3, 63.9, 605.4, 126.8]",APD Lengkap,491.44,1014.77,0.99,78.7,23.3
+2026-11-22T22:28:04.385,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.587,"[510.8, 600.5, 569.1, 648.2]",APD Lengkap,491.44,1014.77,0.99,78.7,23.3
+2026-11-22T22:28:04.385,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.562,"[427.1, 590.2, 488.2, 638.8]",APD Lengkap,491.44,1014.77,0.99,78.7,23.3
+2026-11-22T22:28:05.461,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.89,"[473.8, 168.3, 630.2, 360.1]",APD Lengkap,496.08,1021.79,0.98,77.2,23.3
+2026-11-22T22:28:05.461,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.802,"[530.4, 63.7, 606.1, 127.0]",APD Lengkap,496.08,1021.79,0.98,77.2,23.3
+2026-11-22T22:28:05.461,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.517,"[518.8, 594.1, 570.8, 647.2]",APD Lengkap,496.08,1021.79,0.98,77.2,23.3
+2026-11-22T22:28:05.461,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.508,"[426.6, 583.7, 490.1, 638.3]",APD Lengkap,496.08,1021.79,0.98,77.2,23.3
+2026-11-22T22:28:06.535,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.866,"[475.8, 165.5, 630.9, 364.3]",APD Lengkap,495.34,1018.49,0.98,78.1,23.8
+2026-11-22T22:28:06.535,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.797,"[532.7, 62.1, 610.0, 126.2]",APD Lengkap,495.34,1018.49,0.98,78.1,23.8
+2026-11-22T22:28:06.535,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.574,"[513.8, 599.3, 570.6, 647.6]",APD Lengkap,495.34,1018.49,0.98,78.1,23.8
+2026-11-22T22:28:06.535,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.51,"[424.4, 592.8, 488.8, 639.3]",APD Lengkap,495.34,1018.49,0.98,78.1,23.8
+2026-11-22T22:28:07.603,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.899,"[475.2, 166.9, 631.2, 359.8]",APD Lengkap,493.84,1016.73,0.98,77.8,23.8
+2026-11-22T22:28:07.603,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.801,"[531.0, 62.6, 608.6, 126.6]",APD Lengkap,493.84,1016.73,0.98,77.8,23.8
+2026-11-22T22:28:07.603,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.547,"[424.9, 588.8, 489.7, 639.6]",APD Lengkap,493.84,1016.73,0.98,77.8,23.8
+2026-11-22T22:28:07.603,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.547,"[513.6, 596.6, 572.0, 647.5]",APD Lengkap,493.84,1016.73,0.98,77.8,23.8
+2026-11-22T22:28:08.676,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.898,"[471.7, 165.8, 630.8, 371.9]",APD Lengkap,488.27,1017.37,0.98,78.0,23.4
+2026-11-22T22:28:08.676,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.789,"[528.1, 62.2, 606.7, 125.5]",APD Lengkap,488.27,1017.37,0.98,78.0,23.4
+2026-11-22T22:28:08.676,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.587,"[426.7, 583.2, 490.5, 638.7]",APD Lengkap,488.27,1017.37,0.98,78.0,23.4
+2026-11-22T22:28:08.676,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.581,"[515.3, 592.1, 570.4, 647.6]",APD Lengkap,488.27,1017.37,0.98,78.0,23.4
+2026-11-22T22:28:09.743,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.876,"[473.3, 164.2, 630.1, 367.3]",APD Lengkap,493.92,1010.76,0.99,78.0,23.7
+2026-11-22T22:28:09.743,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.765,"[524.6, 63.1, 605.2, 123.9]",APD Lengkap,493.92,1010.76,0.99,78.0,23.7
+2026-11-22T22:28:09.743,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.535,"[424.9, 596.2, 485.3, 639.3]",APD Lengkap,493.92,1010.76,0.99,78.0,23.7
+2026-11-22T22:28:10.811,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.895,"[472.7, 164.5, 630.9, 364.4]",APD Lengkap,495.25,1012.78,0.99,77.4,23.5
+2026-11-22T22:28:10.811,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.76,"[525.7, 63.5, 604.5, 123.8]",APD Lengkap,495.25,1012.78,0.99,77.4,23.5
+2026-11-22T22:28:10.811,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.566,"[511.6, 596.9, 570.2, 647.6]",APD Lengkap,495.25,1012.78,0.99,77.4,23.5
+2026-11-22T22:28:10.811,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.555,"[424.8, 589.2, 488.6, 638.6]",APD Lengkap,495.25,1012.78,0.99,77.4,23.5
+2026-11-22T22:28:11.884,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.892,"[473.4, 167.6, 631.8, 359.9]",APD Lengkap,495.7,1016.78,0.98,78.0,23.9
+2026-11-22T22:28:11.884,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.803,"[531.4, 62.2, 608.3, 127.2]",APD Lengkap,495.7,1016.78,0.98,78.0,23.9
+2026-11-22T22:28:11.884,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.523,"[510.7, 599.9, 571.8, 648.4]",APD Lengkap,495.7,1016.78,0.98,78.0,23.9
+2026-11-22T22:28:11.884,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.511,"[421.9, 593.0, 488.4, 640.6]",APD Lengkap,495.7,1016.78,0.98,78.0,23.9
+2026-11-22T22:28:12.945,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.89,"[474.4, 167.7, 630.4, 365.1]",APD Lengkap,490.0,1006.84,0.99,78.3,24.1
+2026-11-22T22:28:12.945,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.809,"[534.3, 63.7, 611.5, 123.6]",APD Lengkap,490.0,1006.84,0.99,78.3,24.1
+2026-11-22T22:28:12.945,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.608,"[513.0, 605.3, 569.4, 647.8]",APD Lengkap,490.0,1006.84,0.99,78.3,24.1
+2026-11-22T22:28:14.009,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.854,"[474.4, 167.3, 630.8, 363.7]",APD Lengkap,493.21,1008.52,0.99,78.2,24.4
+2026-11-22T22:28:14.009,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.806,"[532.6, 62.4, 611.2, 126.9]",APD Lengkap,493.21,1008.52,0.99,78.2,24.4
+2026-11-22T22:28:14.009,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.597,"[512.9, 595.6, 570.6, 647.9]",APD Lengkap,493.21,1008.52,0.99,78.2,24.4
+2026-11-22T22:28:14.009,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.575,"[424.4, 581.5, 490.3, 638.8]",APD Lengkap,493.21,1008.52,0.99,78.2,24.4
+2026-11-22T22:28:15.084,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.887,"[474.7, 169.1, 631.4, 369.8]",APD Lengkap,496.93,1019.84,0.98,78.0,24.6
+2026-11-22T22:28:15.084,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.812,"[531.7, 62.8, 610.9, 126.7]",APD Lengkap,496.93,1019.84,0.98,78.0,24.6
+2026-11-22T22:28:15.084,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.58,"[511.0, 598.5, 571.3, 647.9]",APD Lengkap,496.93,1019.84,0.98,78.0,24.6
+2026-11-22T22:28:16.161,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.885,"[473.9, 166.3, 629.5, 366.3]",APD Tidak Lengkap,494.45,1020.32,0.98,77.4,24.3
+2026-11-22T22:28:16.161,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.803,"[532.9, 62.8, 606.3, 126.7]",APD Tidak Lengkap,494.45,1020.32,0.98,77.4,24.3
+2026-11-22T22:28:17.241,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.879,"[477.0, 168.3, 629.5, 361.8]",APD Lengkap,488.12,1008.88,0.99,77.0,23.9
+2026-11-22T22:28:17.241,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.79,"[535.5, 63.0, 611.1, 124.0]",APD Lengkap,488.12,1008.88,0.99,77.0,23.9
+2026-11-22T22:28:17.241,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.594,"[513.2, 601.5, 569.7, 647.7]",APD Lengkap,488.12,1008.88,0.99,77.0,23.9
+2026-11-22T22:28:17.241,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.552,"[424.9, 597.5, 483.5, 639.7]",APD Lengkap,488.12,1008.88,0.99,77.0,23.9
+2026-11-22T22:28:17.241,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.551,"[489.6, 94.4, 540.1, 183.2]",APD Lengkap,488.12,1008.88,0.99,77.0,23.9
+2026-11-22T22:28:18.311,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.861,"[470.4, 166.0, 630.5, 364.9]",APD Lengkap,490.93,1015.32,0.98,77.8,23.6
+2026-11-22T22:28:18.311,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.804,"[531.5, 62.6, 607.6, 126.9]",APD Lengkap,490.93,1015.32,0.98,77.8,23.6
+2026-11-22T22:28:18.311,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.596,"[511.6, 605.0, 569.4, 647.9]",APD Lengkap,490.93,1015.32,0.98,77.8,23.6
+2026-11-22T22:28:19.403,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.908,"[468.3, 164.1, 613.6, 362.5]",APD Lengkap,505.69,1035.96,0.97,76.4,23.4
+2026-11-22T22:28:19.403,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.79,"[509.1, 62.4, 594.8, 127.2]",APD Lengkap,505.69,1035.96,0.97,76.4,23.4
+2026-11-22T22:28:19.403,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.597,"[424.9, 585.4, 489.3, 639.6]",APD Lengkap,505.69,1035.96,0.97,76.4,23.4
+2026-11-22T22:28:19.403,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.592,"[513.4, 598.9, 570.1, 647.9]",APD Lengkap,505.69,1035.96,0.97,76.4,23.4
+2026-11-22T22:28:20.478,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.84,"[445.9, 162.5, 582.2, 367.2]",APD Lengkap,490.9,1023.27,0.98,77.5,22.8
+2026-11-22T22:28:20.478,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.77,"[482.3, 68.1, 578.6, 138.0]",APD Lengkap,490.9,1023.27,0.98,77.5,22.8
+2026-11-22T22:28:21.549,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.88,"[467.7, 168.7, 581.1, 359.8]",APD Tidak Lengkap,496.17,1013.69,0.99,78.0,23.6
+2026-11-22T22:28:21.549,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.628,"[497.9, 87.0, 587.2, 143.6]",APD Tidak Lengkap,496.17,1013.69,0.99,78.0,23.6
+2026-11-22T22:28:22.645,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.846,"[559.0, 179.1, 713.0, 383.0]",APD Lengkap,486.63,1023.27,0.98,76.4,23.5
+2026-11-22T22:28:22.645,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.701,"[630.6, 105.3, 703.8, 165.2]",APD Lengkap,486.63,1023.27,0.98,76.4,23.5
+2026-11-22T22:28:22.645,berpindah_terang_lengkap,4,18,terang,lengkap,sepatu,0.518,"[592.1, 560.0, 659.2, 605.2]",APD Lengkap,486.63,1023.27,0.98,76.4,23.5
+2026-11-22T22:28:23.719,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.89,"[618.8, 187.8, 739.1, 366.0]",APD Tidak Lengkap,495.25,1016.16,0.98,77.1,24.1
+2026-11-22T22:28:24.805,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.745,"[708.8, 139.1, 768.1, 177.4]",APD Tidak Lengkap,492.84,1013.45,0.99,77.0,24.0
+2026-11-22T22:28:25.892,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.878,"[698.4, 213.3, 813.9, 366.6]",APD Tidak Lengkap,489.36,1013.88,0.99,76.8,24.0
+2026-11-22T22:28:25.892,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.774,"[720.1, 146.9, 790.3, 202.2]",APD Tidak Lengkap,489.36,1013.88,0.99,76.8,24.0
+2026-11-22T22:28:26.967,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.853,"[708.1, 231.2, 808.4, 385.9]",APD Tidak Lengkap,495.7,1018.15,0.98,77.9,23.3
+2026-11-22T22:28:26.967,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.751,"[703.9, 172.1, 768.5, 238.2]",APD Tidak Lengkap,495.7,1018.15,0.98,77.9,23.3
+2026-11-22T22:28:28.041,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.739,"[738.5, 130.4, 807.7, 183.8]",APD Tidak Lengkap,494.26,1016.3,0.98,77.7,23.2
+2026-11-22T22:28:29.107,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.738,"[739.3, 129.3, 810.4, 183.5]",APD Tidak Lengkap,478.29,1009.63,0.99,77.0,23.6
+2026-11-22T22:28:30.189,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.763,"[730.1, 130.1, 811.5, 189.2]",APD Tidak Lengkap,479.83,1009.55,0.99,77.2,24.2
+2026-11-22T22:28:31.256,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.744,"[739.8, 131.5, 814.4, 189.3]",APD Tidak Lengkap,482.1,1007.76,0.99,78.3,24.1
+2026-11-22T22:28:32.347,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.756,"[740.0, 130.9, 817.4, 184.0]",APD Tidak Lengkap,508.41,1032.84,0.97,76.6,24.2
+2026-11-22T22:28:33.424,berpindah_terang_lengkap,4,18,terang,lengkap,rompi,0.849,"[729.9, 207.7, 853.6, 378.7]",APD Tidak Lengkap,493.43,1024.0,0.98,78.0,24.3
+2026-11-22T22:28:33.424,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.641,"[771.2, 147.1, 841.6, 192.3]",APD Tidak Lengkap,493.43,1024.0,0.98,78.0,24.3
+2026-11-22T22:28:34.520,berpindah_terang_lengkap,4,18,terang,lengkap,helm,0.502,"[846.9, 165.6, 894.6, 202.7]",APD Tidak Lengkap,494.83,1033.13,0.97,77.9,24.2
