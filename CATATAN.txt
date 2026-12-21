@@ -1,0 +1,4 @@
+20261122_* terang/gelap = DALAM RUANGAN (lampu nyala/mati)
+20261206_174843_ujicoba_sore = uji coba, lux tidak diukur saat merekam (TIDAK dipakai)
+20261206_180705_berpindah_malam = LUAR RUANGAN, malam
+Mulai 7 Des 2026: pagi/siang/malam = LUAR RUANGAN
