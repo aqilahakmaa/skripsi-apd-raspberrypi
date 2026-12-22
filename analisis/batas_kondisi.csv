@@ -1,0 +1,6 @@
+jenis,kondisi,nilai,diuji,ambang_f1
+jarak maksimal,gelap,tidak ada yang memenuhi ambang,4 m (2.0 lux) ; 6 m (12.0 lux) ; 9 m (36.0 lux),0.8
+jarak maksimal,terang,4 m,4 m (18.0 lux) ; 6 m (118.0 lux) ; 9 m (127.0 lux),0.8
+lux minimal,4 m,18 lux,2.0 lux (gelap) ; 18.0 lux (terang),0.8
+lux minimal,6 m,tidak ada yang memenuhi ambang,12.0 lux (gelap) ; 118.0 lux (terang),0.8
+lux minimal,9 m,tidak ada yang memenuhi ambang,36.0 lux (gelap) ; 127.0 lux (terang),0.8
