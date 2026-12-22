@@ -1,0 +1,28 @@
+waktu,skenario,jarak_m,lux,cahaya,jumlah_orang,jumlah_melanggar,pelanggaran,fps,snapshot
+2026-12-16T16:07:30.511,berpindah_terang_tanpa_helm,,,terang,2,2,ID1:tanpa_helm+tanpa_sepatu ; ID2:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.19,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160730_511.jpg
+2026-12-16T16:07:32.630,berpindah_terang_tanpa_helm,,,terang,2,2,ID1:tanpa_helm+tanpa_sepatu ; ID3:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.0,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160732_630.jpg
+2026-12-16T16:07:35.774,berpindah_terang_tanpa_helm,,,terang,1,1,ID1:tanpa_helm+tanpa_sepatu,1.0,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160735_776.jpg
+2026-12-16T16:07:37.889,berpindah_terang_tanpa_helm,,,terang,2,2,ID1:tanpa_helm+tanpa_sepatu ; ID3:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.0,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160737_890.jpg
+2026-12-16T16:07:39.975,berpindah_terang_tanpa_helm,,,terang,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.01,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160739_976.jpg
+2026-12-16T16:07:43.145,berpindah_terang_tanpa_helm,9,5261,terang,2,2,ID1:tanpa_helm+tanpa_sepatu ; ID3:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.0,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160743_146.jpg
+2026-12-16T16:07:44.219,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_sepatu,0.99,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160744_219.jpg
+2026-12-16T16:07:46.346,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.99,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160746_348.jpg
+2026-12-16T16:07:48.493,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_sepatu,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160748_494.jpg
+2026-12-16T16:07:50.628,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,1.0,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160750_628.jpg
+2026-12-16T16:07:55.925,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_sepatu,0.99,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160755_925.jpg
+2026-12-16T16:07:56.993,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_sepatu,0.99,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160756_995.jpg
+2026-12-16T16:07:59.122,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.97,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160759_122.jpg
+2026-12-16T16:08:00.198,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm+tanpa_sepatu,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160800_199.jpg
+2026-12-16T16:08:02.349,berpindah_terang_tanpa_helm,9,5261,terang,1,1,ID1:tanpa_helm,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160802_349.jpg
+2026-12-16T16:08:07.735,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.96,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160807_736.jpg
+2026-12-16T16:08:24.968,berpindah_terang_tanpa_helm,6,1711,terang,2,2,ID1:tanpa_helm ; ID4:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160824_969.jpg
+2026-12-16T16:08:26.047,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160826_048.jpg
+2026-12-16T16:08:31.405,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.97,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160831_405.jpg
+2026-12-16T16:08:35.725,berpindah_terang_tanpa_helm,6,1711,terang,2,2,ID1:tanpa_helm ; ID5:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.97,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160835_726.jpg
+2026-12-16T16:08:36.800,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160836_801.jpg
+2026-12-16T16:08:42.194,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.96,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160842_195.jpg
+2026-12-16T16:08:47.614,berpindah_terang_tanpa_helm,6,1711,terang,1,1,ID1:tanpa_helm,0.96,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160847_614.jpg
+2026-12-16T16:08:53.002,berpindah_terang_tanpa_helm,4,748,terang,1,1,ID1:tanpa_helm,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160853_002.jpg
+2026-12-16T16:08:54.084,berpindah_terang_tanpa_helm,4,748,terang,2,2,ID1:tanpa_helm ; ID6:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.98,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160854_085.jpg
+2026-12-16T16:08:55.181,berpindah_terang_tanpa_helm,4,748,terang,1,1,ID1:tanpa_helm,0.96,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160855_182.jpg
+2026-12-16T16:08:59.486,berpindah_terang_tanpa_helm,4,748,terang,2,2,ID1:tanpa_helm ; ID7:tanpa_helm+tanpa_rompi+tanpa_sepatu,0.96,hasil_uji/20261216_160725_berpindah_terang_tanpa_helm/snapshot/20261216_160859_487.jpg

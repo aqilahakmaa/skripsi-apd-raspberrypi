@@ -1,0 +1,87 @@
+waktu,skenario,jarak_m,lux,cahaya,apd_aktual,jumlah_orang,conf_orang_maks,helm,rompi,sepatu,helm_stabil,rompi_stabil,sepatu_stabil,conf_helm,conf_rompi,conf_sepatu,status,latensi_apd_ms,latensi_orang_ms,latensi_total_ms,fps,cpu_persen,ram_persen,suhu_c
+2026-12-16T16:07:30.511,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.806,0,1,0,0,1,0,,0.818,,APD Tidak Lengkap,525.45,494.9,5301.71,0.19,37.7,20.9,43.3
+2026-12-16T16:07:31.585,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.791,0,1,0,0,1,0,,0.876,,APD Tidak Lengkap,485.61,487.3,1008.3,0.99,77.2,22.0,45.3
+2026-12-16T16:07:32.630,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.755,0,1,0,0,1,0,,0.857,,APD Tidak Lengkap,484.61,482.42,998.46,1.0,78.4,22.6,45.8
+2026-12-16T16:07:33.684,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.757,0,1,0,0,1,0,,0.875,,APD Tidak Lengkap,482.02,482.47,994.83,1.01,78.1,22.4,45.8
+2026-12-16T16:07:34.736,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.755,0,1,0,0,1,0,,0.871,,APD Tidak Lengkap,494.53,483.85,1006.99,0.99,78.6,22.2,47.2
+2026-12-16T16:07:35.774,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,1,0.771,0,1,0,0,1,0,,0.861,,APD Tidak Lengkap,482.3,484.76,995.18,1.0,79.4,21.5,47.2
+2026-12-16T16:07:36.847,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,1,0.811,0,1,0,0,1,0,,0.868,,APD Tidak Lengkap,497.5,489.71,1012.79,0.99,78.0,22.1,47.2
+2026-12-16T16:07:37.889,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.77,0,1,0,0,1,0,,0.839,,APD Tidak Lengkap,481.91,488.06,997.1,1.0,78.6,22.0,48.2
+2026-12-16T16:07:38.941,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,2,0.822,0,0,0,0,1,0,,,,APD Tidak Lengkap,480.4,486.19,992.76,1.01,79.2,22.6,48.7
+2026-12-16T16:07:39.975,berpindah_terang_tanpa_helm,,,terang,tanpa_helm,1,0.799,0,0,0,0,0,0,,,,APD Tidak Lengkap,474.98,487.56,988.71,1.01,79.2,22.3,49.2
+2026-12-16T16:07:41.038,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.762,0,0,0,0,0,0,,,,APD Tidak Lengkap,481.19,496.4,1003.68,1.0,78.9,21.9,48.7
+2026-12-16T16:07:42.097,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.842,0,1,0,0,0,0,,0.887,,APD Tidak Lengkap,487.74,497.18,1012.35,0.99,78.8,22.1,49.7
+2026-12-16T16:07:43.145,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,2,0.795,0,1,0,0,1,0,,0.857,,APD Tidak Lengkap,477.46,499.79,1003.99,1.0,79.5,21.6,49.2
+2026-12-16T16:07:44.219,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.764,0,1,0,0,1,0,,0.852,,APD Tidak Lengkap,487.41,500.42,1014.13,0.99,78.2,21.9,49.7
+2026-12-16T16:07:45.294,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.798,0,0,0,0,1,0,,,,APD Tidak Lengkap,489.63,498.37,1015.12,0.99,77.7,22.6,48.7
+2026-12-16T16:07:46.346,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.824,0,0,0,0,0,0,,,,APD Tidak Lengkap,482.28,497.61,1007.32,0.99,79.5,22.1,49.7
+2026-12-16T16:07:47.429,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.704,0,1,0,0,0,0,,0.838,,APD Tidak Lengkap,496.07,499.87,1022.03,0.98,77.6,22.2,50.6
+2026-12-16T16:07:48.493,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.765,0,1,0,0,1,0,,0.831,,APD Tidak Lengkap,494.26,501.0,1021.25,0.98,79.0,22.5,50.1
+2026-12-16T16:07:49.581,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.772,0,0,0,0,1,0,,,,APD Tidak Lengkap,493.65,510.31,1030.02,0.97,77.5,22.3,50.6
+2026-12-16T16:07:50.628,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.593,1,0,0,0,0,0,0.689,,,APD Tidak Lengkap,482.0,493.48,1001.36,1.0,79.0,21.9,50.1
+2026-12-16T16:07:51.701,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.855,0,0,0,0,0,0,,,,APD Tidak Lengkap,500.18,488.97,1013.99,0.99,78.5,22.4,50.6
+2026-12-16T16:07:52.761,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.843,0,0,0,0,0,0,,,,APD Tidak Lengkap,484.43,507.14,1017.68,0.98,78.4,22.8,52.1
+2026-12-16T16:07:53.808,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.791,1,0,0,0,0,0,0.666,,,APD Tidak Lengkap,493.47,483.28,1003.05,1.0,79.1,22.9,52.1
+2026-12-16T16:07:54.875,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.854,0,1,0,0,0,0,,0.866,,APD Tidak Lengkap,493.13,502.02,1021.4,0.98,79.2,22.5,51.6
+2026-12-16T16:07:55.925,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.889,1,1,0,1,1,0,0.526,0.891,,APD Tidak Lengkap,492.6,488.35,1006.02,0.99,78.3,22.3,51.1
+2026-12-16T16:07:56.993,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.849,0,0,0,0,1,0,,,,APD Tidak Lengkap,487.94,492.76,1007.9,0.99,78.7,21.6,51.1
+2026-12-16T16:07:58.047,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.898,0,1,0,0,1,0,,0.845,,APD Tidak Lengkap,473.79,494.58,993.64,1.01,78.9,22.1,51.6
+2026-12-16T16:07:59.122,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.872,0,0,0,0,0,0,,,,APD Tidak Lengkap,496.84,505.54,1028.94,0.97,77.3,22.3,50.6
+2026-12-16T16:08:00.198,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.896,0,1,0,0,1,0,,0.887,,APD Tidak Lengkap,482.77,505.59,1015.39,0.98,78.5,22.1,52.1
+2026-12-16T16:08:01.281,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.916,0,1,1,0,1,0,,0.904,0.629,APD Tidak Lengkap,495.1,500.36,1023.08,0.98,78.6,22.0,51.6
+2026-12-16T16:08:02.349,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.88,0,1,1,0,1,1,,0.892,0.72,APD Tidak Lengkap,502.46,493.29,1021.52,0.98,78.6,21.7,52.6
+2026-12-16T16:08:03.421,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.9,0,1,1,0,1,1,,0.883,0.586,APD Tidak Lengkap,491.3,494.41,1013.24,0.99,78.8,22.2,51.6
+2026-12-16T16:08:04.486,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.904,0,1,1,0,1,1,,0.896,0.571,APD Tidak Lengkap,496.42,495.24,1018.71,0.98,78.4,23.0,52.1
+2026-12-16T16:08:05.562,berpindah_terang_tanpa_helm,9,5261,terang,tanpa_helm,1,0.925,0,1,1,0,1,1,,0.848,0.713,APD Tidak Lengkap,502.38,502.02,1031.02,0.97,77.7,22.8,52.6
+2026-12-16T16:08:06.644,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.905,0,1,1,0,1,1,,0.873,0.709,APD Tidak Lengkap,497.95,510.27,1035.23,0.97,78.5,22.4,52.1
+2026-12-16T16:08:07.735,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.927,0,1,1,0,1,1,,0.902,0.725,APD Tidak Lengkap,499.96,515.74,1043.57,0.96,78.4,22.3,53.1
+2026-12-16T16:08:08.834,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.913,0,1,1,0,1,1,,0.896,0.662,APD Tidak Lengkap,508.88,507.01,1042.31,0.96,77.8,22.7,52.6
+2026-12-16T16:08:09.904,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.918,0,1,1,0,1,1,,0.886,0.649,APD Tidak Lengkap,498.63,499.08,1024.13,0.98,78.6,22.6,53.1
+2026-12-16T16:08:10.983,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.914,0,1,1,0,1,1,,0.861,0.675,APD Tidak Lengkap,504.63,502.44,1032.94,0.97,77.9,22.2,52.1
+2026-12-16T16:08:12.061,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.908,1,1,1,0,1,1,0.598,0.877,0.687,APD Tidak Lengkap,500.96,503.18,1032.62,0.97,78.4,21.9,53.1
+2026-12-16T16:08:13.138,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.912,1,1,1,1,1,1,0.638,0.867,0.667,APD Lengkap,498.53,500.73,1032.83,0.97,79.3,21.6,52.1
+2026-12-16T16:08:14.214,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.909,0,1,1,1,1,1,,0.877,0.655,APD Lengkap,491.55,513.51,1031.92,0.97,78.4,21.7,52.6
+2026-12-16T16:08:15.306,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.905,1,1,1,1,1,1,0.568,0.868,0.633,APD Lengkap,518.13,503.87,1047.77,0.95,78.4,21.6,54.0
+2026-12-16T16:08:16.391,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.911,1,1,1,1,1,1,0.613,0.871,0.651,APD Lengkap,503.92,508.3,1038.62,0.96,79.4,22.2,52.6
+2026-12-16T16:08:17.469,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.902,0,1,1,1,1,1,,0.871,0.627,APD Lengkap,504.01,501.88,1031.85,0.97,79.1,22.4,52.1
+2026-12-16T16:08:18.564,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.908,1,1,1,1,1,1,0.608,0.878,0.69,APD Lengkap,513.57,510.25,1050.16,0.95,78.5,22.1,52.6
+2026-12-16T16:08:19.630,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.913,1,1,1,1,1,1,0.676,0.874,0.696,APD Lengkap,488.27,504.09,1020.73,0.98,79.3,22.6,53.6
+2026-12-16T16:08:20.690,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.913,1,1,1,1,1,1,0.627,0.872,0.666,APD Lengkap,486.96,502.75,1016.25,0.98,79.6,23.2,53.6
+2026-12-16T16:08:21.753,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.909,1,1,1,1,1,1,0.599,0.869,0.679,APD Lengkap,490.7,501.01,1019.13,0.98,79.6,23.1,53.1
+2026-12-16T16:08:22.819,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.91,0,1,1,1,1,1,,0.879,0.686,APD Lengkap,491.57,501.14,1020.38,0.98,79.2,22.3,54.5
+2026-12-16T16:08:23.897,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.894,1,1,1,1,1,1,0.525,0.885,0.641,APD Lengkap,502.42,501.82,1033.07,0.97,78.9,22.7,54.0
+2026-12-16T16:08:24.968,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,2,0.936,0,1,1,0,1,1,,0.873,0.631,APD Tidak Lengkap,495.03,501.94,1024.7,0.98,78.5,23.0,54.5
+2026-12-16T16:08:26.047,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.907,0,1,1,0,1,1,,0.898,0.642,APD Tidak Lengkap,496.65,495.12,1019.08,0.98,78.7,23.0,55.0
+2026-12-16T16:08:27.131,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.912,0,1,0,0,1,1,,0.843,,APD Tidak Lengkap,497.39,499.12,1024.43,0.98,77.6,23.0,53.6
+2026-12-16T16:08:28.213,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.908,0,1,1,0,1,1,,0.881,0.722,APD Tidak Lengkap,495.53,511.06,1035.87,0.97,78.0,22.3,54.0
+2026-12-16T16:08:29.270,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.903,0,1,1,0,1,1,,0.869,0.655,APD Tidak Lengkap,492.12,492.42,1011.04,0.99,79.2,22.6,54.0
+2026-12-16T16:08:30.333,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.916,0,1,1,0,1,1,,0.896,0.747,APD Tidak Lengkap,489.34,499.3,1017.67,0.98,78.8,22.3,54.5
+2026-12-16T16:08:31.405,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.919,0,1,1,0,1,1,,0.89,0.718,APD Tidak Lengkap,493.71,503.67,1026.57,0.97,78.8,22.8,54.5
+2026-12-16T16:08:32.495,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.902,0,1,1,0,1,1,,0.893,0.765,APD Tidak Lengkap,492.57,510.62,1030.84,0.97,77.6,22.8,54.0
+2026-12-16T16:08:33.572,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.916,0,1,1,0,1,1,,0.874,0.709,APD Tidak Lengkap,507.34,498.8,1033.01,0.97,78.8,23.3,54.0
+2026-12-16T16:08:34.642,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.922,0,1,1,0,1,1,,0.893,0.7,APD Tidak Lengkap,493.43,503.99,1025.67,0.97,78.2,23.0,54.5
+2026-12-16T16:08:35.725,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,2,0.893,1,1,1,0,1,1,0.544,0.889,0.688,APD Tidak Lengkap,503.56,502.23,1035.33,0.97,78.2,23.0,53.1
+2026-12-16T16:08:36.800,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.898,0,1,1,0,1,1,,0.885,0.692,APD Tidak Lengkap,492.4,496.96,1016.28,0.98,78.7,22.4,54.5
+2026-12-16T16:08:37.889,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.895,0,1,1,0,1,1,,0.886,0.688,APD Tidak Lengkap,501.23,500.55,1030.01,0.97,78.0,22.5,53.1
+2026-12-16T16:08:38.947,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.895,0,1,1,0,1,1,,0.882,0.699,APD Tidak Lengkap,500.9,484.18,1014.57,0.99,78.8,22.3,53.6
+2026-12-16T16:08:40.017,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.915,0,1,0,0,1,1,,0.863,,APD Tidak Lengkap,502.34,495.09,1024.48,0.98,79.0,22.3,53.6
+2026-12-16T16:08:41.105,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.915,0,1,1,0,1,1,,0.874,0.562,APD Tidak Lengkap,504.95,508.01,1040.43,0.96,78.4,22.4,53.6
+2026-12-16T16:08:42.194,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.92,0,1,1,0,1,1,,0.901,0.623,APD Tidak Lengkap,506.19,510.41,1043.93,0.96,79.1,22.1,53.1
+2026-12-16T16:08:43.295,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.894,0,1,1,0,1,1,,0.861,0.539,APD Tidak Lengkap,503.48,509.69,1041.7,0.96,77.9,22.7,54.5
+2026-12-16T16:08:44.375,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.918,0,1,1,0,1,1,,0.875,0.592,APD Tidak Lengkap,501.82,504.88,1033.94,0.97,79.1,22.3,54.0
+2026-12-16T16:08:45.451,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.925,0,1,1,0,1,1,,0.89,0.806,APD Tidak Lengkap,501.0,502.97,1030.47,0.97,78.5,22.5,54.0
+2026-12-16T16:08:46.532,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.908,0,1,1,0,1,1,,0.902,0.788,APD Tidak Lengkap,498.4,508.18,1032.86,0.97,79.3,22.8,54.5
+2026-12-16T16:08:47.614,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.921,0,1,1,0,1,1,,0.91,0.826,APD Tidak Lengkap,505.88,500.22,1038.6,0.96,78.0,22.8,55.5
+2026-12-16T16:08:48.706,berpindah_terang_tanpa_helm,6,1711,terang,tanpa_helm,1,0.923,0,1,1,0,1,1,,0.907,0.817,APD Tidak Lengkap,500.6,503.45,1031.88,0.97,78.5,21.9,55.0
+2026-12-16T16:08:49.788,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.918,0,1,1,0,1,1,,0.904,0.825,APD Tidak Lengkap,498.61,511.09,1037.4,0.96,79.4,22.3,54.0
+2026-12-16T16:08:50.860,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.918,0,1,1,0,1,1,,0.903,0.824,APD Tidak Lengkap,500.78,499.79,1027.55,0.97,78.8,22.6,54.5
+2026-12-16T16:08:51.934,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.92,0,1,1,0,1,1,,0.907,0.828,APD Tidak Lengkap,498.57,502.66,1028.43,0.97,79.1,22.3,53.6
+2026-12-16T16:08:53.002,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.916,0,1,1,0,1,1,,0.898,0.815,APD Tidak Lengkap,496.0,500.76,1023.02,0.98,79.7,21.7,54.5
+2026-12-16T16:08:54.084,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,2,0.918,0,1,1,0,1,1,,0.899,0.829,APD Tidak Lengkap,497.5,498.17,1023.21,0.98,78.1,22.3,55.5
+2026-12-16T16:08:55.181,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.918,0,1,1,0,1,1,,0.895,0.828,APD Tidak Lengkap,510.93,500.16,1038.56,0.96,77.8,22.6,54.5
+2026-12-16T16:08:56.242,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.919,0,1,1,0,1,1,,0.891,0.83,APD Tidak Lengkap,496.31,476.64,1000.37,1.0,78.5,23.3,54.0
+2026-12-16T16:08:57.319,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.92,0,1,1,0,1,1,,0.893,0.805,APD Tidak Lengkap,500.92,502.84,1031.37,0.97,78.3,22.3,54.5
+2026-12-16T16:08:58.403,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,1,0.91,0,1,1,0,1,1,,0.893,0.787,APD Tidak Lengkap,489.62,518.09,1037.02,0.96,78.5,22.5,55.5
+2026-12-16T16:08:59.486,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,2,0.92,0,1,1,0,1,1,,0.894,0.83,APD Tidak Lengkap,501.21,508.13,1036.76,0.96,78.5,21.9,54.5
+2026-12-16T16:09:00.594,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,2,0.917,0,1,1,0,1,1,,0.891,0.801,APD Tidak Lengkap,516.23,504.05,1048.88,0.95,76.7,21.9,55.0
+2026-12-16T16:09:01.689,berpindah_terang_tanpa_helm,4,748,terang,tanpa_helm,2,0.923,0,1,1,0,1,1,,0.897,0.829,APD Tidak Lengkap,507.38,510.68,1048.31,0.95,78.8,22.6,56.0
